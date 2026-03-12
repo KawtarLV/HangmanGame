@@ -1,0 +1,14 @@
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/bin/Debug/net8.0/HangmanGame
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/bin/Debug/net8.0/HangmanGame.deps.json
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/bin/Debug/net8.0/HangmanGame.runtimeconfig.json
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/bin/Debug/net8.0/HangmanGame.dll
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/bin/Debug/net8.0/HangmanGame.pdb
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.AssemblyInfoInputs.cache
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.AssemblyInfo.cs
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.csproj.CoreCompileInputs.cache
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.dll
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/refint/HangmanGame.dll
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.pdb
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/HangmanGame.genruntimeconfig.cache
+/Users/kawtarsadik/Projects/HangmanGame/HangmanGame/obj/Debug/net8.0/ref/HangmanGame.dll
