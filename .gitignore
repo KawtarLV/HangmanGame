@@ -1,0 +1,7 @@
+# Build outputs
+/HangmanGame/bin/
+/HangmanGame/obj/
+
+# IDE files
+.DS_Store
+*.user
