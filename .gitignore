@@ -5,3 +5,5 @@
 # IDE files
 .DS_Store
 *.user
+.idea/
+.vs/
